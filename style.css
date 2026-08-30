@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #ff758c,
+        #ff7eb3,
+        #ff4d6d
+    );
+}
+
+.love-card {
+    width: 350px;
+    padding: 40px 25px;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+
+    border-radius: 25px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+
+    color: white;
+}
+
+.heart {
+    font-size: 80px;
+    animation: heartbeat 1s infinite;
+}
+
+h1 {
+    margin: 15px 0;
+    font-size: 32px;
+}
+
+p {
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+
+    background: white;
+    color: #ff3366;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff3366;
+    color: white;
+
+    transform: scale(1.1);
+}
+
+#message {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+@keyframes heartbeat {
+    0% {
+        transform: scale(1);
+    }
+
+    25% {
+        transform: scale(1.2);
+    }
+
+    50% {
+        transform: scale(1);
+    }
+
+    75% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
